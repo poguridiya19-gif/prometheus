@@ -1,0 +1,13 @@
+[Unit]
+Description=My Simple Background Service
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/opt/prometheus/prometheus --config.file=/opt/prometheus/prometheus.yml
+Restart=always
+
+
+[Install]
+WantedBy=multi-user.target
+
